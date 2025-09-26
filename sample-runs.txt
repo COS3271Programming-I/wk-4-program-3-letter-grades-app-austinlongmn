@@ -1,0 +1,11 @@
+Sample run 1
+Enter a test score: 87
+Grade = B+
+
+Sample run 2
+Enter a test score: 85
+Grade = B
+
+Sample run 3
+Enter a test score: 98
+Grade = A
